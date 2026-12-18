@@ -1,0 +1,52 @@
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+.env*/
+ENV/
+env.bak/
+venv.bak/
+
+# Bytecode y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Archivos específicos de Flask / Werkzeug / Jinja
+instance/
+.webassets-cache
+.flaskenv
+*.db
+*.sqlite
+*.sqlite3
+
+# Variables de entorno y secretos (usa un .env.example para documentarlas)
+.env
+*.pem
+*.key
+secrets.json
+
+# Pruebas, linters y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Logs
+*.log
+logs/
